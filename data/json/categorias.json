@@ -1,0 +1,474 @@
+[
+  {
+    "categoria": "I",
+    "tipo": "estandar",
+    "descripcion_7": "Automóviles, camperos y camionetas",
+    "descripcion_5": "Automóviles, camperos y camionetas",
+    "peajes_tarifa_actual": 185,
+    "peajes_historia": 160
+  },
+  {
+    "categoria": "II",
+    "tipo": "estandar",
+    "descripcion_7": "Buses",
+    "descripcion_5": "Buses y camiones de dos ejes",
+    "peajes_tarifa_actual": 186,
+    "peajes_historia": 160
+  },
+  {
+    "categoria": "III",
+    "tipo": "estandar",
+    "descripcion_7": "Camiones pequeños de dos ejes",
+    "descripcion_5": "Camiones de tres y cuatro ejes",
+    "peajes_tarifa_actual": 180,
+    "peajes_historia": 159
+  },
+  {
+    "categoria": "IV",
+    "tipo": "estandar",
+    "descripcion_7": "Camiones grandes de dos ejes",
+    "descripcion_5": "Camiones de cinco ejes",
+    "peajes_tarifa_actual": 186,
+    "peajes_historia": 160
+  },
+  {
+    "categoria": "V",
+    "tipo": "estandar",
+    "descripcion_7": "Camiones de tres y cuatro ejes",
+    "descripcion_5": "Camiones de seis ejes",
+    "peajes_tarifa_actual": 187,
+    "peajes_historia": 160
+  },
+  {
+    "categoria": "VI",
+    "tipo": "estandar",
+    "descripcion_7": "Camiones de cinco ejes",
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 104,
+    "peajes_historia": 96
+  },
+  {
+    "categoria": "VII",
+    "tipo": "estandar",
+    "descripcion_7": "Camiones de seis ejes",
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 100,
+    "peajes_historia": 92
+  },
+  {
+    "categoria": "E-IV",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 0,
+    "peajes_historia": 1
+  },
+  {
+    "categoria": "E1-II",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 0,
+    "peajes_historia": 1
+  },
+  {
+    "categoria": "E1-III",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 2,
+    "peajes_historia": 3
+  },
+  {
+    "categoria": "E1-IV",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 1,
+    "peajes_historia": 2
+  },
+  {
+    "categoria": "E1-V",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 1,
+    "peajes_historia": 1
+  },
+  {
+    "categoria": "E1-VI",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 1,
+    "peajes_historia": 1
+  },
+  {
+    "categoria": "E1-VII",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 1,
+    "peajes_historia": 1
+  },
+  {
+    "categoria": "E2-I",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 1,
+    "peajes_historia": 1
+  },
+  {
+    "categoria": "E2-II",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 2,
+    "peajes_historia": 3
+  },
+  {
+    "categoria": "E2-III",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 2,
+    "peajes_historia": 2
+  },
+  {
+    "categoria": "E2-IV",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 2,
+    "peajes_historia": 2
+  },
+  {
+    "categoria": "E2-V",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 2,
+    "peajes_historia": 2
+  },
+  {
+    "categoria": "E2-VII",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 1,
+    "peajes_historia": 1
+  },
+  {
+    "categoria": "EA",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 46,
+    "peajes_historia": 87
+  },
+  {
+    "categoria": "EC",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 11,
+    "peajes_historia": 16
+  },
+  {
+    "categoria": "EG",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 42,
+    "peajes_historia": 83
+  },
+  {
+    "categoria": "EIE",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 3,
+    "peajes_historia": 0
+  },
+  {
+    "categoria": "EJE ADICIONAL",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 26,
+    "peajes_historia": 0
+  },
+  {
+    "categoria": "EJE ADICIONAL R",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 22,
+    "peajes_historia": 0
+  },
+  {
+    "categoria": "EJE GRUA",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 24,
+    "peajes_historia": 0
+  },
+  {
+    "categoria": "ER",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 42,
+    "peajes_historia": 81
+  },
+  {
+    "categoria": "EXCI",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 0,
+    "peajes_historia": 1
+  },
+  {
+    "categoria": "EXCII",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 0,
+    "peajes_historia": 1
+  },
+  {
+    "categoria": "EXCIII",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 0,
+    "peajes_historia": 1
+  },
+  {
+    "categoria": "IE",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 109,
+    "peajes_historia": 118
+  },
+  {
+    "categoria": "IE1",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 12,
+    "peajes_historia": 12
+  },
+  {
+    "categoria": "IE10",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 2,
+    "peajes_historia": 5
+  },
+  {
+    "categoria": "IE1A",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 1,
+    "peajes_historia": 1
+  },
+  {
+    "categoria": "IE1B",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 1,
+    "peajes_historia": 1
+  },
+  {
+    "categoria": "IE2",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 3,
+    "peajes_historia": 4
+  },
+  {
+    "categoria": "IE2A",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 1,
+    "peajes_historia": 1
+  },
+  {
+    "categoria": "IE2B",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 1,
+    "peajes_historia": 1
+  },
+  {
+    "categoria": "IE3",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 3,
+    "peajes_historia": 4
+  },
+  {
+    "categoria": "IE4",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 2,
+    "peajes_historia": 2
+  },
+  {
+    "categoria": "IEE",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 12,
+    "peajes_historia": 18
+  },
+  {
+    "categoria": "IEEE",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 6,
+    "peajes_historia": 9
+  },
+  {
+    "categoria": "IIA",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 3,
+    "peajes_historia": 11
+  },
+  {
+    "categoria": "IIE",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 88,
+    "peajes_historia": 96
+  },
+  {
+    "categoria": "IIE1",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 11,
+    "peajes_historia": 11
+  },
+  {
+    "categoria": "IIE2",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 2,
+    "peajes_historia": 2
+  },
+  {
+    "categoria": "IIIE",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 33,
+    "peajes_historia": 50
+  },
+  {
+    "categoria": "IVE",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 27,
+    "peajes_historia": 44
+  },
+  {
+    "categoria": "IX",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 1,
+    "peajes_historia": 1
+  },
+  {
+    "categoria": "IXE",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 0,
+    "peajes_historia": 2
+  },
+  {
+    "categoria": "POLCA",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 0,
+    "peajes_historia": 34
+  },
+  {
+    "categoria": "UNICA",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 1,
+    "peajes_historia": 1
+  },
+  {
+    "categoria": "VE",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 12,
+    "peajes_historia": 34
+  },
+  {
+    "categoria": "VE1",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 1,
+    "peajes_historia": 1
+  },
+  {
+    "categoria": "VIE",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 3,
+    "peajes_historia": 15
+  },
+  {
+    "categoria": "VIIE",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 3,
+    "peajes_historia": 16
+  },
+  {
+    "categoria": "VIII",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 2,
+    "peajes_historia": 2
+  },
+  {
+    "categoria": "VIIIE",
+    "tipo": "especial",
+    "descripcion_7": null,
+    "descripcion_5": null,
+    "peajes_tarifa_actual": 0,
+    "peajes_historia": 2
+  }
+]

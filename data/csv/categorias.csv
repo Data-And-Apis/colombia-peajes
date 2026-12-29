@@ -1,0 +1,60 @@
+categoria,tipo,descripcion_7,descripcion_5,peajes_tarifa_actual,peajes_historia
+I,estandar,"Automóviles, camperos y camionetas","Automóviles, camperos y camionetas",185,160
+II,estandar,Buses,Buses y camiones de dos ejes,186,160
+III,estandar,Camiones pequeños de dos ejes,Camiones de tres y cuatro ejes,180,159
+IV,estandar,Camiones grandes de dos ejes,Camiones de cinco ejes,186,160
+V,estandar,Camiones de tres y cuatro ejes,Camiones de seis ejes,187,160
+VI,estandar,Camiones de cinco ejes,,104,96
+VII,estandar,Camiones de seis ejes,,100,92
+E-IV,especial,,,0,1
+E1-II,especial,,,0,1
+E1-III,especial,,,2,3
+E1-IV,especial,,,1,2
+E1-V,especial,,,1,1
+E1-VI,especial,,,1,1
+E1-VII,especial,,,1,1
+E2-I,especial,,,1,1
+E2-II,especial,,,2,3
+E2-III,especial,,,2,2
+E2-IV,especial,,,2,2
+E2-V,especial,,,2,2
+E2-VII,especial,,,1,1
+EA,especial,,,46,87
+EC,especial,,,11,16
+EG,especial,,,42,83
+EIE,especial,,,3,0
+EJE ADICIONAL,especial,,,26,0
+EJE ADICIONAL R,especial,,,22,0
+EJE GRUA,especial,,,24,0
+ER,especial,,,42,81
+EXCI,especial,,,0,1
+EXCII,especial,,,0,1
+EXCIII,especial,,,0,1
+IE,especial,,,109,118
+IE1,especial,,,12,12
+IE10,especial,,,2,5
+IE1A,especial,,,1,1
+IE1B,especial,,,1,1
+IE2,especial,,,3,4
+IE2A,especial,,,1,1
+IE2B,especial,,,1,1
+IE3,especial,,,3,4
+IE4,especial,,,2,2
+IEE,especial,,,12,18
+IEEE,especial,,,6,9
+IIA,especial,,,3,11
+IIE,especial,,,88,96
+IIE1,especial,,,11,11
+IIE2,especial,,,2,2
+IIIE,especial,,,33,50
+IVE,especial,,,27,44
+IX,especial,,,1,1
+IXE,especial,,,0,2
+POLCA,especial,,,0,34
+UNICA,especial,,,1,1
+VE,especial,,,12,34
+VE1,especial,,,1,1
+VIE,especial,,,3,15
+VIIE,especial,,,3,16
+VIII,especial,,,2,2
+VIIIE,especial,,,0,2

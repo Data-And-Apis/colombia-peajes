@@ -1,0 +1,507 @@
+{
+  "name": "colombia-peajes",
+  "title": "Peajes de Colombia con tarifas por categoría de vehículo",
+  "description": "203 peajes de Colombia con ubicación, operador y tarifa vigente por categoría de vehículo, y el historial de tarifas de los peajes de la ANI de enero de 2014 a mayo de 2026.",
+  "version": "1.0.0",
+  "created": "2026-12-28",
+  "source_updated": {
+    "ani_tarifas": "2026-09-02",
+    "ani_historico": "2026-09-02",
+    "invias_peajes": "2026-12-19"
+  },
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0",
+      "title": "Creative Commons Attribution Share-Alike 4.0",
+      "path": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "ANI, Tarifas de Peajes ANI",
+      "path": "https://www.datos.gov.co/d/7gj8-j6i3"
+    },
+    {
+      "title": "ANI, Tráfico Vehicular ANI",
+      "path": "https://www.datos.gov.co/d/8yi9-t44c"
+    },
+    {
+      "title": "INVÍAS, Peajes",
+      "path": "https://www.datos.gov.co/d/68qj-5xux"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Data and APIs",
+      "path": "https://dataandapis.com",
+      "role": "maintainer"
+    }
+  ],
+  "keywords": [
+    "colombia",
+    "peajes",
+    "tarifas",
+    "ani",
+    "invias",
+    "transporte",
+    "carreteras"
+  ],
+  "summary": {
+    "peajes": 203,
+    "por_estado": {
+      "vigente": 188,
+      "sin_tarifa": 3,
+      "no_operativo": 3,
+      "historico": 9
+    },
+    "con_coordenadas": 178,
+    "con_tarifa_actual": 188,
+    "tarifa_de_ani": 129,
+    "tarifa_de_invias": 59,
+    "tarifa_de_invias_administrado_por_invias": 35,
+    "tarifa_de_invias_otros": 24,
+    "ani_en_ambas_listas": 101,
+    "ani_en_ambas_listas_invias_coincide": 0,
+    "tarifa_de_ani_ultimo_cambio_anio": "2026",
+    "tarifa_de_ani_cambio_ese_anio": 121,
+    "en_ani_y_en_invias": 137,
+    "solo_ani": 25,
+    "solo_invias": 41,
+    "administrados_por_invias": 50,
+    "administrados_por_invias_con_historia": 36,
+    "con_historia": 162,
+    "historia_desde": "2014-01",
+    "historia_hasta": "2026-05",
+    "filas_fuente_historia": 149944,
+    "periodos_historia": 18366,
+    "series_historia": 1776,
+    "periodos_en_cero": 1833,
+    "peajes_en_cero_abril_2020": 102,
+    "peajes_con_dato_abril_2020": 103,
+    "tarifas_actuales": 1700,
+    "categorias": 59,
+    "categorias_especiales": 52,
+    "cambios_categoria_i": {
+      "cambios": 1465,
+      "cambios_en_enero": 1163,
+      "porcentaje_enero": 79,
+      "cambios_por_mes": {
+        "enero": 1163,
+        "febrero": 28,
+        "marzo": 8,
+        "abril": 68,
+        "mayo": 13,
+        "junio": 5,
+        "julio": 19,
+        "agosto": 89,
+        "septiembre": 16,
+        "octubre": 13,
+        "noviembre": 28,
+        "diciembre": 15
+      },
+      "por_anio": {
+        "2014": {
+          "peajes": 95,
+          "con_cambio": 6,
+          "un_cambio": 6,
+          "dos_cambios": 0,
+          "tres_o_mas": 0
+        },
+        "2015": {
+          "peajes": 112,
+          "con_cambio": 91,
+          "un_cambio": 87,
+          "dos_cambios": 4,
+          "tres_o_mas": 0
+        },
+        "2016": {
+          "peajes": 120,
+          "con_cambio": 108,
+          "un_cambio": 98,
+          "dos_cambios": 7,
+          "tres_o_mas": 3
+        },
+        "2017": {
+          "peajes": 120,
+          "con_cambio": 116,
+          "un_cambio": 109,
+          "dos_cambios": 7,
+          "tres_o_mas": 0
+        },
+        "2018": {
+          "peajes": 113,
+          "con_cambio": 106,
+          "un_cambio": 105,
+          "dos_cambios": 1,
+          "tres_o_mas": 0
+        },
+        "2019": {
+          "peajes": 103,
+          "con_cambio": 93,
+          "un_cambio": 92,
+          "dos_cambios": 0,
+          "tres_o_mas": 1
+        },
+        "2020": {
+          "peajes": 102,
+          "con_cambio": 97,
+          "un_cambio": 97,
+          "dos_cambios": 0,
+          "tres_o_mas": 0
+        },
+        "2021": {
+          "peajes": 115,
+          "con_cambio": 103,
+          "un_cambio": 98,
+          "dos_cambios": 4,
+          "tres_o_mas": 1
+        },
+        "2022": {
+          "peajes": 121,
+          "con_cambio": 119,
+          "un_cambio": 117,
+          "dos_cambios": 2,
+          "tres_o_mas": 0
+        },
+        "2023": {
+          "peajes": 125,
+          "con_cambio": 31,
+          "un_cambio": 21,
+          "dos_cambios": 10,
+          "tres_o_mas": 0
+        },
+        "2024": {
+          "peajes": 128,
+          "con_cambio": 123,
+          "un_cambio": 25,
+          "dos_cambios": 91,
+          "tres_o_mas": 7
+        },
+        "2025": {
+          "peajes": 129,
+          "con_cambio": 124,
+          "un_cambio": 50,
+          "dos_cambios": 68,
+          "tres_o_mas": 6
+        },
+        "2026": {
+          "peajes": 123,
+          "con_cambio": 118,
+          "un_cambio": 118,
+          "dos_cambios": 0,
+          "tres_o_mas": 0
+        }
+      }
+    }
+  },
+  "resources": [
+    {
+      "name": "peajes",
+      "path": "data/csv/peajes.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": "id",
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Identificador de este conjunto de datos: ani-<id de la ANI> o invias-<código de INVÍAS>"
+          },
+          {
+            "name": "nombre",
+            "type": "string",
+            "description": "Nombre del peaje"
+          },
+          {
+            "name": "estado",
+            "type": "string",
+            "description": "vigente (tiene tarifa publicada), sin_tarifa (INVÍAS lo lista sin tarifa), no_operativo (así lo marca INVÍAS) o historico (solo aparece en el historial de la ANI)"
+          },
+          {
+            "name": "administrador",
+            "type": "string",
+            "description": "invias, ani, departamento, municipio o distrito, según INVÍAS; ani para los peajes que solo publica la ANI"
+          },
+          {
+            "name": "operador",
+            "type": "string",
+            "description": "Responsable del peaje según INVÍAS"
+          },
+          {
+            "name": "id_ani",
+            "type": "integer",
+            "description": "Identificador del peaje en los datos de la ANI"
+          },
+          {
+            "name": "codigo_invias",
+            "type": "integer",
+            "description": "Código del peaje en los datos de INVÍAS"
+          },
+          {
+            "name": "nombre_ani",
+            "type": "string",
+            "description": "Nombre tal como lo publica la ANI"
+          },
+          {
+            "name": "nombre_invias",
+            "type": "string",
+            "description": "Nombre tal como lo publica INVÍAS"
+          },
+          {
+            "name": "ubicacion",
+            "type": "string",
+            "description": "Vía y kilómetro, texto de INVÍAS"
+          },
+          {
+            "name": "sector",
+            "type": "string",
+            "description": "Sector de la vía, texto de INVÍAS"
+          },
+          {
+            "name": "sentido",
+            "type": "string",
+            "description": "Sentido de cobro, texto de INVÍAS"
+          },
+          {
+            "name": "codigo_tramo",
+            "type": "string",
+            "description": "Código del tramo de la red vial nacional"
+          },
+          {
+            "name": "poste_referencia",
+            "type": "string",
+            "description": "Poste de referencia y metros: 13+600"
+          },
+          {
+            "name": "territorial",
+            "type": "string",
+            "description": "Dirección territorial de INVÍAS (nombre del departamento)"
+          },
+          {
+            "name": "latitud",
+            "type": "number",
+            "description": "Latitud, grados decimales"
+          },
+          {
+            "name": "longitud",
+            "type": "number",
+            "description": "Longitud, grados decimales"
+          },
+          {
+            "name": "esquema_categorias",
+            "type": "string",
+            "description": "siete, cinco u otro: cuántas de las categorías I a VII cobra"
+          },
+          {
+            "name": "tarifa_i",
+            "type": "integer",
+            "description": "Tarifa vigente de la categoría I, en pesos"
+          },
+          {
+            "name": "tarifa_ii",
+            "type": "integer",
+            "description": "Tarifa vigente de la categoría II, en pesos"
+          },
+          {
+            "name": "tarifa_iii",
+            "type": "integer",
+            "description": "Tarifa vigente de la categoría III, en pesos"
+          },
+          {
+            "name": "tarifa_iv",
+            "type": "integer",
+            "description": "Tarifa vigente de la categoría IV, en pesos"
+          },
+          {
+            "name": "tarifa_v",
+            "type": "integer",
+            "description": "Tarifa vigente de la categoría V, en pesos"
+          },
+          {
+            "name": "tarifa_vi",
+            "type": "integer",
+            "description": "Tarifa vigente de la categoría VI, en pesos"
+          },
+          {
+            "name": "tarifa_vii",
+            "type": "integer",
+            "description": "Tarifa vigente de la categoría VII, en pesos"
+          },
+          {
+            "name": "fuente_tarifa",
+            "type": "string",
+            "description": "ani o invias: de dónde sale la tarifa vigente"
+          },
+          {
+            "name": "fecha_ultimo_cambio",
+            "type": "date",
+            "description": "Fecha del último cambio de las categorías I a VII según la ANI"
+          },
+          {
+            "name": "historia_desde",
+            "type": "string",
+            "description": "Primer mes con historial, AAAA-MM"
+          },
+          {
+            "name": "historia_hasta",
+            "type": "string",
+            "description": "Último mes con historial, AAAA-MM"
+          }
+        ]
+      }
+    },
+    {
+      "name": "tarifas_actuales",
+      "path": "data/csv/tarifas_actuales.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "id_peaje",
+          "categoria"
+        ],
+        "foreignKeys": [
+          {
+            "fields": "id_peaje",
+            "reference": {
+              "resource": "peajes",
+              "fields": "id"
+            }
+          },
+          {
+            "fields": "categoria",
+            "reference": {
+              "resource": "categorias",
+              "fields": "categoria"
+            }
+          }
+        ],
+        "fields": [
+          {
+            "name": "id_peaje",
+            "type": "string",
+            "description": "Peaje"
+          },
+          {
+            "name": "categoria",
+            "type": "string",
+            "description": "Categoría tal como la publica la fuente, incluidas las especiales"
+          },
+          {
+            "name": "valor",
+            "type": "integer",
+            "description": "Tarifa vigente en pesos"
+          },
+          {
+            "name": "fecha_cambio",
+            "type": "date",
+            "description": "Fecha del último cambio de esa tarifa según la ANI"
+          },
+          {
+            "name": "fuente",
+            "type": "string",
+            "description": "ani o invias"
+          }
+        ]
+      }
+    },
+    {
+      "name": "tarifas_historicas",
+      "path": "data/csv/tarifas_historicas.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "id_peaje",
+          "categoria",
+          "desde"
+        ],
+        "foreignKeys": [
+          {
+            "fields": "id_peaje",
+            "reference": {
+              "resource": "peajes",
+              "fields": "id"
+            }
+          },
+          {
+            "fields": "categoria",
+            "reference": {
+              "resource": "categorias",
+              "fields": "categoria"
+            }
+          }
+        ],
+        "fields": [
+          {
+            "name": "id_peaje",
+            "type": "string",
+            "description": "Peaje"
+          },
+          {
+            "name": "categoria",
+            "type": "string",
+            "description": "Categoría tal como la publica la ANI"
+          },
+          {
+            "name": "desde",
+            "type": "string",
+            "description": "Primer mes del periodo, AAAA-MM"
+          },
+          {
+            "name": "hasta",
+            "type": "string",
+            "description": "Último mes del periodo, AAAA-MM"
+          },
+          {
+            "name": "valor",
+            "type": "integer",
+            "description": "Tarifa en pesos durante el periodo; 0 cuando la ANI reportó el peaje sin cobro"
+          }
+        ]
+      }
+    },
+    {
+      "name": "categorias",
+      "path": "data/csv/categorias.csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": "categoria",
+        "fields": [
+          {
+            "name": "categoria",
+            "type": "string",
+            "description": "Código de la categoría"
+          },
+          {
+            "name": "tipo",
+            "type": "string",
+            "description": "estandar (I a VII) o especial"
+          },
+          {
+            "name": "descripcion_7",
+            "type": "string",
+            "description": "Vehículos de la categoría en los peajes con siete categorías"
+          },
+          {
+            "name": "descripcion_5",
+            "type": "string",
+            "description": "Vehículos de la categoría en los peajes con cinco categorías"
+          },
+          {
+            "name": "peajes_tarifa_actual",
+            "type": "integer",
+            "description": "Peajes con tarifa vigente en la categoría"
+          },
+          {
+            "name": "peajes_historia",
+            "type": "integer",
+            "description": "Peajes con historial en la categoría"
+          }
+        ]
+      }
+    }
+  ]
+}
